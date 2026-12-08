@@ -179,7 +179,7 @@ for semester- or year-long projects.
 
     
  
-<span style="font-size:15px">
+
 <hr>
 <h2>Academic Background</h2>
 
@@ -266,5 +266,3 @@ Here are a few starting points.
   Photo credit: <a href="https://www.ucl.ac.uk/biosciences/people/max-telford">Max Telford</a>,
   All Souls' Visiting Fellows Farewell night, June 2023.
 </p>
-
-<span style="font-size:15px">
