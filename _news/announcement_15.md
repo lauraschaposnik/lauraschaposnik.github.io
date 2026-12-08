@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Presidential Early Career Award"
+summary: "I have been awarded the Presidential Early Career Award for Scientists and Engineers (PECASE) by President Biden."
 date: 2025-01-15 07:59:00-0400
 inline: true
 ---

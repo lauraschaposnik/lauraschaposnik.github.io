@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "The Power of Many"
+summary: "Our paper with Sheryl Hsu and Fidel I. Schaposnik Massolo on a Physarum swarm Steiner tree algorithm has been accepted in Scientific Reports."
 date: 2022-08-08 07:59:00-0400
 inline: true
 ---

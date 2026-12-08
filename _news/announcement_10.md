@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Housing forecasts via stock market indicators"
+summary: "Our paper with my student Varun Mittal has been accepted for publication in Heliyon."
 date: 2023-05-10 07:59:00-0400
 inline: true
 ---

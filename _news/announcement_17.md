@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "New papers on social cohesion and sustainable optimisation"
+summary: "Our paper with Robin Dunbar and Sheryl Hsu on social cohesion has been published in Chaos, Solitons & Fractals. Our paper with Marina Lin on carbon-aware optimisation has been accepted in Scientific Reports."
 date: 2025-06-20 07:59:00-0400
 inline: true
 ---

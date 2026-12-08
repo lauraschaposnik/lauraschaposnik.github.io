@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "IMSA Governing Board and GIMS"
+summary: "I am joining the Governing Board of the Institute of the Mathematical Sciences of the Americas (IMSA). Together with James Unwin, I have also created the Global Institute for Mathematical Science, offering student research fellowships funded by private donors."
 date: 2026-02-25 15:00:00-0600
 inline: true
 related_posts: false

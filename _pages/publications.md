@@ -11,6 +11,8 @@ heading: Publications
 
 <!-- _pages/publications.md -->
 
+<p><a href="/research-overview/" class="btn btn-outline-primary">Research overview</a></p>
+
 <script>
 function filterSubject(filter) {
   var list = document.getElementById("publicationList");

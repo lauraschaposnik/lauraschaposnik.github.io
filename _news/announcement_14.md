@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Puedo leer con Paco"
+summary: "I have created a new book series to teach children to read in Spanish, with plans for companion workbooks bringing mathematics into Paco’s world."
 date: 2024-04-22 07:59:00-0400
 inline: true
 ---

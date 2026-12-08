@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "NSF FRG grant"
+summary: "I have been awarded an NSF FRG grant with Motohico Mulase, Justin Sawon and Olivia Dumitrescu. Updates on our activities will appear on the FRG website."
 date: 2022-07-01 07:59:00-0400
 inline: true
 ---

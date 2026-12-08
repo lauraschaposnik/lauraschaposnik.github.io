@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "In memory of Fidel Arturo Schaposnik"
+summary: "With the deepest sadness, my brother Fidel and I bid farewell to our father, Fidel Arturo Schaposnik, who passed away on 29 July 2023 in La Plata, Argentina."
 date: 2023-07-29 07:59:00-0400
 inline: true
 ---

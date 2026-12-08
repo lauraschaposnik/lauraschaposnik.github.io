@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "My first half marathon"
+summary: "On 11 October, I completed my first half marathon, the Oxford Half, in 2:24:16."
 date: 2026-10-11 12:00:00+0100
 inline: true
 ---

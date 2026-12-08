@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Cell fusion through slime mold network dynamics"
+summary: "Our paper with my student Sheryl Hsu has been accepted for publication in the Journal of the Royal Society Interface."
 date: 2022-03-07 07:59:00-0400
 inline: true
 ---

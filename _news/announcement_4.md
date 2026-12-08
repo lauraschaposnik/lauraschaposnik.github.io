@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Visiting Fellowship at All Souls"
+summary: "I will be a Visiting Fellow at All Souls College, University of Oxford, in spring 2023."
 date: 2022-03-01 07:59:00-0400
 inline: true
 ---

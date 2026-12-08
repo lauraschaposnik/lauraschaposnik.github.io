@@ -23,8 +23,9 @@ I have given <b>150+ talks</b> on my research area as well as outreach talks ove
   <a href="/travelmap/">Open the map</a>
 </div>
 
+{% comment %}Exclude organiser-only records; retain separate talks and entries with a speaker role.{% endcomment %}
 {%- for y in page.years %}
-   {% bibliography -f talks -q @*[year={{y}}]* %}
+   {% bibliography -f talks -q @*[year={{y}} && role!=organizer]* %}
 {% endfor %}
 
 </div>

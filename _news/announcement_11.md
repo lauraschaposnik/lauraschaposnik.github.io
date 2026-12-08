@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Christopher Mahadeo joins my group"
+summary: "Christopher Mahadeo will join my group as a postdoctoral researcher at UIC in autumn 2023, after completing his PhD."
 date: 2023-05-1 07:59:00-0400
 inline: true
 ---

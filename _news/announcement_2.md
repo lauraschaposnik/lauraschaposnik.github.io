@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Mengxue Yang’s PhD defence"
+summary: "Mengxue Yang has successfully defended her thesis, “Generalized Opers”, and will spend the coming years at the Universities of Heidelberg and Oxford."
 date: 2022/01/15 16:11:00-0400
 inline: true
 ---

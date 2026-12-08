@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Postdoctoral positions at UIC"
+summary: "We are hiring postdoctoral researchers at UIC, including a position in my group. Details and application links are available in the announcement."
 date: 2022-10-14 07:59:00-0400
 inline: true
 ---

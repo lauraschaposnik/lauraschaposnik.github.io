@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "A call for action"
+summary: "A call to make mathematics workshops more inclusive, with attention to women, early-career researchers and the voices missing from our community."
 date: 2000-04-22 07:59:00-0400
 inline: true
 ---

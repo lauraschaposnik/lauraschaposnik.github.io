@@ -569,6 +569,56 @@ footer.sticky-bottom {
   }
 }
 
+// Complete news archive, separate from the compact homepage announcements.
+.news-archive {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .news-archive-link {
+    display: block;
+    padding: 1.25rem 0;
+    text-decoration: none;
+
+    &:hover .news-archive-title,
+    &:focus-visible .news-archive-title {
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 4px;
+    }
+  }
+
+  .news-archive-title {
+    color: var(--global-theme-color);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0 0 0.4rem;
+  }
+
+  .news-archive-summary {
+    color: var(--global-text-color);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin: 0 0 0.5rem;
+  }
+
+  .news-archive-date {
+    color: var(--global-text-color);
+    display: block;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    opacity: 0.7;
+  }
+}
+
 .pagination {
   .page-item {
     .page-link {

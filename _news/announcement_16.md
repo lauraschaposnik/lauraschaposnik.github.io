@@ -1,5 +1,7 @@
 ---
 layout: post
+title: "Two workshops at UIC"
+summary: "We will host Inspiring Mathematics in July and the FRG Fall Workshop on Quantization and Lagrangians later in the year, with funding for students from the Midwest to attend the latter."
 date: 2021-06-12 07:59:00-0400
 inline: true
 ---
