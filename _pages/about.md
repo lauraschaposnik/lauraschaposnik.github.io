@@ -171,6 +171,10 @@ which supports student research through fellowships
 for semester- or year-long projects.
 </p>
 
+<nav class="about-links" aria-label="Initiatives">
+  <a href="/initiatives/">All initiatives, communities and toolkits</a>
+</nav>
+
 
 
  

@@ -4,7 +4,7 @@ title: Community
 nav: true
 nav_order: 4
 dropdown: true
-children: 
+children:
     - title: Research Group
       permalink: /group/
     - title: Outreach
@@ -13,9 +13,7 @@ children:
       permalink: /collaborators/
     - title: Visitors
       permalink: /visitors/
-    - title: What Will We
-      permalink: /www/
 
 ---
 
- 
+
