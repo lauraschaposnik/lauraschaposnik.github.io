@@ -1,0 +1,132 @@
+# Add verified URLs and original artwork here as each tool becomes available.
+# Empty fields do not produce buttons or broken images.
+- id: legible
+  title: Legible
+  category: Research and writing
+  monogram: L
+  logo: /assets/img/tools/legible-airship.png
+  logo_alt: AIRSHIP Lab
+  summary: Explore AI-generated perspectives on how a research paper reads to different audiences.
+  image: /assets/img/tools/legible-how-it-works.png
+  image_alt: "Legible workflow: a paper is read by three independent AI reader agents, an editor agent and a reviewer agent, producing a report and optional background lessons."
+  image_caption: How Legible works
+  url: https://claude.ai/artifact/Km1D6F4HM5kWYPUHdXxLjt
+  github: https://github.com/lauraschaposnik/legible
+  arxiv:
+  description: >-
+    Legible uses AI agents to read a paper from the perspectives of a student,
+    an early-career academic and a field expert, alongside an editor and a
+    reviewer. It identifies where each reader loses the thread and can prepare
+    short lessons on the background they need. It is intended for researchers
+    revising a paper and readers approaching an unfamiliar subject. Its scores
+    are AI-generated judgements, not assessments by human readers or referees.
+  access: The Claude version requires a Claude account to run the agents.
+
+- id: locus-libri
+  title: Locus Libri
+  category: Books and everyday life
+  monogram: LL
+  logo:
+  summary: Catalogue a home library from photographs and find where each book lives.
+  availability: Mobile downloads are planned.
+  image: /assets/img/tools/locus-libri-workflow.svg
+  image_alt: "Illustrated workflow: photograph a shelf, review the book list, and find each book with its location."
+  image_caption: An illustrated guide to the workflow
+  url: /locuslibri/
+  open_label: Explore app
+  github:
+  arxiv:
+  description: >-
+    Locus Libri turns photographs of bookshelves into a searchable library.
+    Each book stays connected to its source photograph and its room or shelf,
+    making it easier to find a particular copy. Readers can review and correct
+    the books identified from a photograph before adding them. The app is
+    intended for people organising a personal or shared collection.
+
+- id: cuentalo
+  title: Cuéntalo
+  category: Stories and communication
+  monogram: C
+  logo:
+  summary: Turn a personal experience into a story to tell aloud.
+  availability: Mobile downloads are planned.
+  image: /assets/img/tools/cuentalo-example.png
+  image_alt: Cuéntalo’s prototype showing cards with suggestions for telling a story aloud.
+  image_caption: Storytelling suggestions from the prototype
+  url: /cuentalo/
+  open_label: Explore app
+  github:
+  arxiv:
+  description: >-
+    Cuéntalo helps shape an experience into a story, with attention to its
+    opening, pacing and ending. Alongside the written story, it offers
+    suggestions for telling it aloud and for the settings in which it might
+    be shared. It is intended for people who want to communicate their own
+    experiences more clearly and keep the stories that matter to them.
+
+- id: hitchin-tree
+  title: Hitchin Genealogy Tree
+  category: Mathematics and community
+  monogram: HT
+  logo:
+  summary: Explore mathematical mentorship around Nigel Hitchin.
+  image: /assets/img/tools/hitchin-tree.jpg
+  image_alt: The Hitchin genealogy network, with coloured nodes and a search panel for descendants.
+  image_caption: Explore the genealogy network
+  url: /hitchintree/
+  github: https://github.com/lauraschaposnik/lauraschaposnik.github.io/blob/master/assets/trees/hitchintree.html
+  arxiv:
+  description: >-
+    This interactive tree brings together mathematical genealogy around Nigel
+    Hitchin. Visitors can zoom into the network to find names and follow
+    connections, with colours indicating degrees of separation. It is intended
+    for mathematicians, students and anyone interested in the communities that
+    grow through research supervision. Its records come from the Mathematics
+    Genealogy Project and reflect the information available there.
+
+- id: safe-zones
+  title: Safe Zones
+  category: Research toolkit
+  monogram: SZ
+  logo:
+  collaborators: With Michelle Lin, Gabriela Ravenna, Ashna Dagam and Sanjay Dagam
+  summary: Explore which links to remove to protect regions of a network.
+  image: /assets/img/tools/safe-zones.jpg
+  image_alt: Safe Zones example comparing link-removal strategies in an airport network, with a protected group of airports shaded green.
+  image_caption: An airport-network example from the toolkit
+  url: https://claude.ai/artifact/2fBHtEWdNSauc64nRok48d
+  github: https://github.com/liminae/safezones
+  slides: https://claude.ai/artifact/FKcboZ7k8ETVr8VnCrenFt
+  arxiv:
+  description: >-
+    Safe Zones explores SCOPE, Source-Aware Cut Optimization for Protective
+    Edge Removal. It studies how a limited number of link removals can
+    separate parts of a network from an outbreak source, taking account of
+    uncertainty about the source and the populations to protect. Interactive
+    examples compare removal strategies and connect the mathematical framework
+    to airport and commuting networks. The toolkit is intended for researchers
+    and students studying network structure, epidemic models and intervention
+    strategies.
+
+- id: movement-certificates
+  title: Movement Certificates
+  category: Research toolkit
+  monogram: MC
+  logo:
+  collaborators: With Isabella Yin
+  summary: Explore how far an optimal set of sensors can move as the data change.
+  image: /assets/img/tools/movement-certificates.jpg
+  image_alt: Movement Certificates interface showing an example traffic dataset, movement settings and an explanation of the analysis.
+  image_caption: The toolkit’s example data and analysis interface
+  url: https://claude.ai/artifact/DaHRbHW7P5AJac3srjKGUB
+  github: https://github.com/sdg-bella/movement-stability-of-sensors-under-perturbations
+  arxiv: https://arxiv.org/abs/2610.08152
+  description: >-
+    Developed with Isabella Yin, this toolkit explores sensor placement in
+    data that vary over time. It compares changes in the optimal sensor set
+    with bounds on how far that set can move across a chosen graph. Example
+    datasets and user-supplied measurements support exploration of traffic,
+    environmental monitoring and related problems. It is intended for
+    researchers and students working on sensing, optimisation and time-series
+    data.
+  access: The numerical analysis runs in the browser. Optional AI agents require access through Claude.

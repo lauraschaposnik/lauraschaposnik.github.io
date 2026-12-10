@@ -26,7 +26,7 @@ social: true  # includes social icons at the bottom of the page
 
 
 
-I am a <b>Professor of Mathematics</b> at the University of Illinois Chicago and <b>Director of the AI+Math Initiative</b> at <a href="https://www.equitechfutures.com/">Equitech Futures</a>. My research spans pure and applied mathematics, from Higgs bundles, moduli spaces, and mathematical physics to network dynamics, optimization, and data-informed models of complex systems.
+I am a <b>Professor of Mathematics</b> at the University of Illinois Chicago and <b>Director of the AI+Math Initiative</b> at <a href="https://www.equitechfutures.com/">Equitech Futures</a>. I am also a co-founder of <a href="https://airship-lab.github.io/">AIRSHIP Lab</a> and the <a href="https://lqute.lab.uic.edu/">Laboratory for Quantum Theory at the Extremes (LQuTE)</a> at UIC. My research spans pure and applied mathematics, from Higgs bundles, moduli spaces, and mathematical physics to network dynamics, optimization, and data-informed models of complex systems.
 
 Collaboration and mentoring are central to my work. Alongside my research, I build initiatives and resources that create opportunities for discovery: from student research programs and mathematical communities to children’s books and creative STEM projects.
 

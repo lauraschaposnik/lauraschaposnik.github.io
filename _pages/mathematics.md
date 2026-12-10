@@ -15,6 +15,10 @@ children:
       permalink: /events/
     - title: Media
       permalink: /media/
+    - title: Collaborators
+      permalink: /collaborators/
+    - title: Visitors
+      permalink: /visitors/
 ---
 
 

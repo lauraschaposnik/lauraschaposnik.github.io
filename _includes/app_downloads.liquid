@@ -1,0 +1,18 @@
+<section class="app-downloads" aria-labelledby="app-downloads-title">
+  <h2 id="app-downloads-title">Availability</h2>
+  {% unless page.app_store_url or page.android_url %}
+  <p>App Store and Android downloads are planned. Links will appear here when the mobile releases are ready.</p>
+  {% endunless %}
+  <div class="app-download-options">
+    {% if page.app_store_url %}
+    <a class="tool-button tool-button-primary" href="{{ page.app_store_url }}">Download on the App Store</a>
+    {% else %}
+    <span class="app-download-planned">App Store <span>Planned</span></span>
+    {% endif %}
+    {% if page.android_url %}
+    <a class="tool-button tool-button-primary" href="{{ page.android_url }}">Download for Android</a>
+    {% else %}
+    <span class="app-download-planned">Android <span>Planned</span></span>
+    {% endif %}
+  </div>
+</section>

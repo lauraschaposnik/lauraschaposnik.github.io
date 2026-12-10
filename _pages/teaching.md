@@ -15,4 +15,8 @@ children:
       permalink: /teaching-prosp/
     - title: Graduate Applications
       permalink: /teaching-guide/
+    - title: Research Group
+      permalink: /group/
+    - title: Outreach
+      permalink: /outreach/
 ---

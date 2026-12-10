@@ -6,7 +6,7 @@ description: "Mathematical communities, student research and resources to explor
 nav: false
 ---
 
-Collaboration and mentoring are central to my work. Alongside my research, I create opportunities to discover, learn and explore: through student research programmes, mathematical communities, shared tools, children’s books and creative STEM activities. This page brings together current projects and earlier initiatives.
+Collaboration and mentoring are central to my work. Alongside my research, I create opportunities to discover, learn and explore: through student research programmes, mathematical communities, shared tools, children’s books and creative STEM activities. This page summarises some of my current and earlier initiatives, with links to fuller descriptions and resources found in different parts of this website.
 
 ## AI + Mathematics
 
